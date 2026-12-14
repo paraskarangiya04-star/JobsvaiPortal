@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@source "../../templates";
+
+@theme {
+    --color-jobsvai-navy:#1E3A8A;
+    --color-jobsvai-teal:#0D9488;
+    --color-jobsvai-amber:#D97706;
+}

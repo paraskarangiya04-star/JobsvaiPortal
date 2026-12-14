@@ -1,0 +1,103 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Home - JobsvaiPortal
+{% endblock %}
+
+{% block content %}
+
+<section class="bg-white py-24">
+    <div class="max-w-5xl mx-auto px-6 text-center">
+        <h1 class="text-4xl md:text-6xl font-bold text-jobsvai-navy mb-6">
+            Find Your Dream Job Today
+        </h1>
+        <p class="text-lg text-slate-600 mb-10">
+            Discover thousands of job opportunities and build your career
+            with JobsvaiPortal.
+        </p>
+
+        <div class="bg-slate-100 p-4 rounded-xl shadow-md">
+
+            <form class="flex flex-col md:flex-row gap-3">
+                 <input type="text" placeholder="Job title or keyword" class="flex-1 p-4 rounded-lg border border-slate-300"/>
+                 <input type="text" placeholder="Location" class="flex-1 p-4 rounded-lg border border-slate-300"/>
+
+                 <button type="button" class="bg-jobsvai-teal text-white px-8 py-4 rounded-lg font-semibold hover:bg-teal-700">
+                    Search Jobs
+                </button>
+
+            </form>
+        </div>
+        <p class="mt-6 text-sm text-slate-500">
+            Popular searches: Python Developer, Web Developer, UI Designer
+        </p>
+    </div>
+</section>
+
+<section class="max-w-7xl mx-auto px-6 py-16">
+
+    <h2 class="text-3xl font-bold text-jobsvai-navy text-center mb-10">
+        Why Choose JobsvaiPortal?
+    </h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+        <div class="bg-white p-8 rounded-xl shadow">
+            <h3 class="text-xl font-bold mb-3">Find Jobs</h3>
+            <p class="text-slate-600">
+                Explore job opportunities according to your skills.
+            </p>
+        </div>
+
+        <div class="bg-white p-8 rounded-xl shadow">
+            <h3 class="text-xl font-bold mb-3">Top Companies</h3>
+            <p class="text-slate-600">
+                Discover companies and their latest vacancies.
+            </p>
+        </div>
+
+        <div class="bg-white p-8 rounded-xl shadow">
+            <h3 class="text-xl font-bold mb-3">Easy Applications</h3>
+            <p class="text-slate-600">
+                Apply for jobs and track your applications.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+<section class="max-w-7xl mx-auto px-6 py-16">
+
+    <h2 class="text-3xl font-bold text-jobsvai-navy text-center mb-10">
+        Why Choose JobsvaiPortal?
+    </h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+        <div class="bg-white p-8 rounded-xl shadow">
+            <h3 class="text-xl font-bold mb-3">Find Jobs</h3>
+            <p class="text-slate-600">
+                Explore job opportunities according to your skills.
+            </p>
+        </div>
+
+        <div class="bg-white p-8 rounded-xl shadow">
+            <h3 class="text-xl font-bold mb-3">Top Companies</h3>
+            <p class="text-slate-600">
+                Discover companies and their latest vacancies.
+            </p>
+        </div>
+
+        <div class="bg-white p-8 rounded-xl shadow">
+            <h3 class="text-xl font-bold mb-3">Easy Applications</h3>
+            <p class="text-slate-600">
+                Apply for jobs and track your applications.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+{% endblock %}
+
+

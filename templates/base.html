@@ -1,0 +1,57 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" contenet="width=divice-width, initial-scale=1.0"/>
+
+        <title>{% block title %}JobsvaiPortal-Find Your Job{% endblock %}</title>
+        <link rel="stylesheet" href="{% static "css/output.css" %}">
+    </head>
+    <body class="bg-slate-50 text-slate-800">
+    
+            <!-- Header -->
+            <header class="bg-jobsvai-navy text-white shadow-lg">
+                <div class="max-w-7xl max-auto px-6 py-4 flex justify-between items-center">
+
+                    <a href="/" class="text-2xl font-bold">
+                        jobs<span class="text-jobsvai-teal">vai</span>Portal
+                    </a>
+
+                <nav class="hidden md:flex gap-8 items-center">
+                    <a href="/" class="hover:text-jobsvai-teal">Home</a>
+                    <a href="#" class="hover:text-jobsvai-teal">Find Jobs</a>
+                    <a href="#" class="hover:text-jobsvai-teal">Companies</a>
+                    <a href="#" class="hover:text-jobsvai-teal">About</a>
+
+                    <a href="#" class="bg-jobsvai-teal px-5 py-2 rounded-lg">
+                    Login / Register
+                    </a>
+                </nav>
+                </div>
+            </header>
+         <main>
+            {% block content %}
+            {% endblock %}
+        </main>
+
+        <!-- Footer -->
+        <footer class="bg-jobsvai-navy text-white mt-16">
+            <div class="max-w-7xl mx-auto px-6 py-10 text-center">
+
+                <h2 class="text-xl font-bold mb-3">
+                    JobsvaiPortal
+                </h2>
+
+                <p class="text-slate-300">
+                    Connecting talented people with great opportunities.
+                </p>
+
+                <p class="text-slate-400 mt-6 text-sm">
+                    © 2026 JobsvaiPortal. All rights reserved.
+                </p>
+
+            </div>
+        </footer>
+    </body>
+</html>
